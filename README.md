@@ -57,6 +57,7 @@
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3731-find-missing-elements](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Backtracking
@@ -74,6 +75,7 @@
 | [0148-sort-list](https://github.com/Im-Ritiksoni/Leetcode/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/Im-Ritiksoni/Leetcode/tree/master/0912-sort-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [3731-find-missing-elements](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 | [1015-smallest-integer-divisible-by-k](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1512-number-of-good-pairs](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3668-restore-finishing-order](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3731-find-missing-elements](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3731-find-missing-elements) |
 ## Pigeonhole Principle
 |  |
 | ------- |
