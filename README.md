@@ -51,6 +51,7 @@
 | [1470-shuffle-the-array](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1512-number-of-good-pairs](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2574-left-and-right-sum-differences](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2574-left-and-right-sum-differences) |
@@ -145,4 +146,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Im-Ritiksoni/Leetcode/tree/master/0069-sqrtx) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
