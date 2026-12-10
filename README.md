@@ -27,6 +27,7 @@
 | [2942-find-words-containing-character](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3794-reverse-string-prefix](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Im-Ritiksoni/Leetcode/tree/master/0148-sort-list) |
+| [3794-reverse-string-prefix](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
