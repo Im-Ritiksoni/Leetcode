@@ -1,4 +1,42 @@
 class Solution {
+
+    private String binary(int n) {
+        if (n == 0) return "0";
+        StringBuilder sb = new StringBuilder();
+        while (n > 0) {
+            sb.append(n % 2);
+            n /= 2;
+        }
+        return sb.reverse().toString();
+    }
+
+    public String convertDateToBinary(String date) {
+        String[] s = date.split("-");
+        return binary(Integer.parseInt(s[0])) + "-"
+             + binary(Integer.parseInt(s[1])) + "-"
+             + binary(Integer.parseInt(s[2]));
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+class Solution {
     public String convertDateToBinary(String date) {
         int n = date.length();
         int x = 0;
@@ -18,3 +56,5 @@ class Solution {
         return answer;
     }
 }
+
+*/
