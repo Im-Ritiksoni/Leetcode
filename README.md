@@ -14,6 +14,7 @@
 | [1512-number-of-good-pairs](https://github.com/Im-Ritiksoni/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2485-find-the-pivot-integer](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3280-convert-date-to-binary](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3280-convert-date-to-binary) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## String
 |  |
@@ -28,6 +29,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/Im-Ritiksoni/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3110-score-of-a-string) |
+| [3280-convert-date-to-binary](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3794-reverse-string-prefix](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/Im-Ritiksoni/Leetcode/tree/master/3838-weighted-word-mapping) |
